@@ -1,0 +1,9 @@
+gensim
+ipykernel
+matplotlib
+nltk
+numpy
+pandas
+plotly
+scikit-learn
+torch
